@@ -5,13 +5,43 @@ export default function Films() {
 		<>
 		<div className={styles.filmspage_films_container}>
 
-			{/*Upcoming*/}
+			{/*NEEDLE IN THE HAY*/}
 				<div className={styles.scene_work}>
-					<h4>Upcoming</h4>
+					<h4>Needle in the Hay (2027)</h4>
 					<iframe 
 						width="560" 
 						height="315" 
-						src="https://www.youtube.com/embed/videoseries?si=F3Eqhjqhtmj90UZ8&amp;list=PLhWPNW-JgaZMNXT11ZKwtqa1IWeWXifYc" 
+						src="https://www.youtube.com/embed/uBoDZep86gk?si=agplb-qUvSv55JuJ" 
+						title="Contact for Full Link" 
+						frameborder="0" 
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+						referrerpolicy="strict-origin-when-cross-origin" 
+						allowfullscreen>
+					</iframe>
+				</div>
+
+			{/*THE PERUVIAN CREATURE*/}
+				<div className={styles.scene_work}>
+					<h4>The Peruvian Creature (2026)</h4>
+					<iframe 
+						width="560" 
+						height="315" 
+						src="https://www.youtube.com/embed/IY8Cl1mRZzw?si=PMpRiEoBpPH4i9qd" 
+						title="Contact for Full Link" 
+						frameborder="0" 
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+						referrerpolicy="strict-origin-when-cross-origin" 
+						allowfullscreen>
+					</iframe>
+				</div>
+
+			{/*SCENE STUDIES*/}
+				<div className={styles.scene_work}>
+					<h4>Scene Studies (2023-2025)</h4>
+					<iframe 
+						width="560" 
+						height="315" 
+						src="https://www.youtube.com/embed/videoseries?si=avJ6TBIrlb_-1V8q&amp;list=PLhWPNW-JgaZPAdmgR9LQNtIkeM-XMs0nP" 
 						title="YouTube video player" 
 						frameborder="0" 
 						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -20,28 +50,13 @@ export default function Films() {
 					</iframe>
 				</div>
 
-			{/*Class Training*/}
-				<div className={styles.scene_work}>
-					<h4>Class Training</h4>
-					<iframe 
-						width="560" 
-						height="315" 
-						src="https://www.youtube.com/embed/videoseries?si=M71k4E7IIg_0EIMV&amp;list=PLhWPNW-JgaZPAdmgR9LQNtIkeM-XMs0nP" 
-						title="YouTube video player" 
-						frameborder="0" 
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-						referrerpolicy="strict-origin-when-cross-origin" 
-						allowfullscreen>
-					</iframe>
-				</div>
-
-			{/*Anyone But Me*/}
+			{/*ANYONE BUT ME*/}
 				<div className={styles.weekly}>
-					<h4>Skating Life (2024)</h4>
+					<h4>Anyone But Me (2024)</h4>
 					<iframe 
 						width="560" 
 						height="315" 
-						src="https://www.youtube.com/embed/videoseries?si=hdCAHWGo0icz6I44&amp;list=PLhWPNW-JgaZM0-7jhOaG_rrE1olATQU3L" 
+						src="https://www.youtube.com/embed/AuyLtosSvAY?si=pFin396nRJLgVC1Z" 
 						title="YouTube video player" 
 						frameborder="0" 
 						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -50,7 +65,7 @@ export default function Films() {
 				</iframe>
 				</div>
 
-			{/*Nocturne*/}
+			{/*NOCTURNE*/}
 			<div className={styles.nocturne}>
 				<h4>Nocturne (2025)</h4>
 				<iframe
@@ -66,13 +81,13 @@ export default function Films() {
 				</iframe>
 			</div>
 
-			{/*The Startup*/}
+			{/*THE STARTUP WEB SERIES*/}
 				<div className={styles.scene_work}>
-					<h4>The Startup (2018-2021)</h4>
+					<h4>The Startup Web Series (2018-2021)</h4>
 					<iframe 
 						width="560" 
 						height="315" 
-						src="https://www.youtube.com/embed/videoseries?si=VnIdMedgWgDHXqVN&amp;list=PLhWPNW-JgaZPPU8dFXVchYdGC-3bBrPFb" 
+						src="https://www.youtube.com/embed/Y9YR9_YuZbE?si=UB-JqujwbQXUixey" 
 						title="YouTube video player" 
 						frameborder="0" 
 						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -81,33 +96,40 @@ export default function Films() {
 					</iframe>
 				</div>
 
-			{/*Wendell Watkins is Falling*/}
+			{/*WENDELL WATKINS IS FALLING*/}
 			<div className={styles.wwif_film}>
 				<h4>Wendell Watkins is Falling (2023)</h4>
 				<iframe 
 					loading="lazy"
 					width="560" 
 					height="315"
-					src="https://www.youtube.com/embed/DXAifQUVQGY?si=4MEVSt9_s2n6PExF" 
+					src="https://www.youtube.com/embed/DXAifQUVQGY?si=0Lwsrwq9KcHxWpRE" 
 					title="YouTube video player" 
 					frameborder="0" 
 					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 			</div>
 
-			{/*Fast Food*/}
+			{/*FAST FOOD*/}
 
 
-			{/*King of Cribbage*/}
+			{/*KING OF CRIBBAGE*/}
 			<div className={styles.king_of_cribbage_film}>
-				<h4>King of Cribbage</h4>
+				<h4>King of Cribbage (2022)</h4>
 				<iframe 
 					loading="lazy"
-					width="560" height="315" src="https://www.youtube.com/embed/5Z12AR_Imtc?si=sy_otL7PSl3xR-Xs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+					width="560" 
+          height="315"
+          src="https://www.youtube.com/embed/5Z12AR_Imtc?si=sy_otL7PSl3xR-Xs"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
 			</div>
 
 			{/*100 Years of the Kentucky Theatre*/}
 			<div className={styles.hundred_years_film}>
-				<h4>100 Years of the Ky Theatre</h4>
+				<h4>100 Years of the Ky Theatre (2023)</h4>
 				<iframe
 					loading="lazy"
 					width="560" 
@@ -118,6 +140,24 @@ export default function Films() {
 					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
 					allowfullscreen
 					>
+				</iframe>
+			</div>
+
+			{/*NIGHT OF THE FIRST DAY*/}
+			<div className={styles.the_chronometry_device_film}>
+				<h4>Night of the First Day (2021)</h4>
+				<iframe
+					loading="lazy"
+					width="560" 
+					height="315" 
+					src="https://www.youtube.com/embed/1clm1yhDllY?si=PoCmwvKv75DOslVd" 
+					title="YouTube video player" 
+					frameborder="0" 
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+					referrerpolicy="strict-origin-when-cross-origin" 
+					allowfullscreen
+					alt="Night of the First Day"
+				>
 				</iframe>
 			</div>
 
